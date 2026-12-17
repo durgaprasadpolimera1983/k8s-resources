@@ -24,10 +24,10 @@ spec:
             operator: In
             values:
             - roboshop
-          # - key: project
-          #   operator: In
-          #   values:
-          #   - "amazon"
+          - key: project
+            operator: In
+            values:
+            - "amazon"
       requiredDuringSchedulingIgnoredDuringExecution:
         nodeSelectorTerms:
         - matchExpressions:
