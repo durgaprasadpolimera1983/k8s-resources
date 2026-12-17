@@ -20,14 +20,14 @@ spec:
       - weight: 10
         preference:
           matchExpressions:
-          # - key: project
-          #   operator: In
-          #   values:
-          #   - roboshop
           - key: project
             operator: In
             values:
-            - "amazon"
+            - roboshop
+          # - key: project
+          #   operator: In
+          #   values:
+          #   - "amazon"
       requiredDuringSchedulingIgnoredDuringExecution:
         nodeSelectorTerms:
         - matchExpressions:
